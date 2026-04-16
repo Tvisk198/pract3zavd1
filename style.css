@@ -1,0 +1,75 @@
+/* Soft gray gradient background */
+body {
+    background: linear-gradient(135deg, #e6e9f0 0%, #eef1f5 100%);
+    text-align: center; 
+    padding: 100px 20px;
+    font-family: 'Montserrat', sans-serif;
+    min-height: 100vh;
+    margin: 0;
+}
+
+/* Light blocks styling */
+.card {
+    display: inline-block; 
+    width: 260px;          
+    padding: 30px 25px;    
+    border: 1px solid #ffffff; 
+    background-color: #fafbfc; 
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08); 
+    margin: 0 20px;
+    text-align: left; 
+    vertical-align: top;
+    border-radius: 16px;
+    position: relative; 
+}
+
+/* Letterpress effect for the heading */
+.card h2 {
+    text-align: center;
+    color: #9aa0a6; 
+    font-weight: 600;
+    
+    /* 2 shadows: white up, dark gray down */
+    text-shadow: 0px -1px 0px #ffffff, 
+                 0px 1px 0px #707070;
+                 
+    margin-top: 0;
+    margin-bottom: 20px;
+    font-size: 24px;
+    letter-spacing: 1px;
+}
+
+/* Paragraph text */
+.card p {
+    color: #5f6368;
+    font-size: 14px;
+    line-height: 1.7;
+    text-align: justify;
+    margin: 0;
+}
+
+/* "Sticker" created with ::before pseudo-element */
+.card::before {
+    content: "";
+    display: block; 
+    width: 90px;    
+    height: 35px;   
+    
+    /* Semi-transparent yellow color */
+    background-color: rgba(255, 204, 0, 0.65); 
+    
+    /* Rounded only at the top */
+    border-radius: 12px 12px 0 0; 
+    
+    /* Negative margin to pull it up */
+    margin-top: -50px; 
+    
+    /* Margin left to center it (approximate based on width) */
+    margin-left: 85px; 
+    
+    margin-bottom: 15px; 
+    
+    /* Extra aesthetic touches */
+    backdrop-filter: blur(4px);
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
